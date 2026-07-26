@@ -1,0 +1,34 @@
+:root { color-scheme: light; --ink:#172126; --muted:#68767d; --line:#dfe6e8; --accent:#0e7c66; --accent-dark:#075c4c; --surface:#fff; --wash:#f2f6f5; }
+* { box-sizing:border-box; }
+body { margin:0; min-height:100vh; font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif; color:var(--ink); background:linear-gradient(135deg,#e8f0ed,#f8faf9 55%,#e7efed); }
+button,textarea { font:inherit; }
+.app-shell { width:min(1180px,calc(100% - 40px)); height:min(820px,calc(100vh - 40px)); min-height:620px; margin:20px auto; display:grid; grid-template-columns:280px 1fr; overflow:hidden; background:var(--surface); border:1px solid rgba(26,67,59,.14); border-radius:24px; box-shadow:0 24px 70px rgba(30,62,56,.15); }
+.sidebar { padding:28px; display:flex; flex-direction:column; gap:28px; color:#eef8f5; background:#123d35; }
+.brand { display:flex; align-items:center; gap:12px; }
+.brand-mark { display:grid; place-items:center; width:42px; height:42px; border-radius:13px; color:#123d35; background:#bcebdc; font-weight:900; }
+.brand strong,.brand small { display:block; }.brand small { margin-top:2px; color:#b9cec8; }
+.status-card { display:flex; align-items:center; gap:12px; padding:14px; border:1px solid rgba(255,255,255,.12); border-radius:14px; background:rgba(255,255,255,.07); }
+.status-card strong,.status-card small { display:block; }.status-card small { margin-top:3px; color:#b9cec8; font-size:12px; }
+.status-dot { width:10px; height:10px; border-radius:50%; background:#efb44d; box-shadow:0 0 0 5px rgba(239,180,77,.14); }
+.status-dot.online { background:#55d6a8; box-shadow:0 0 0 5px rgba(85,214,168,.14); }
+.agent-list { display:grid; gap:9px; }.agent-list div { padding:10px 12px; border-radius:10px; color:#d7e7e2; background:rgba(255,255,255,.045); }
+.eyebrow { margin:0; color:var(--accent); font-size:11px; font-weight:800; letter-spacing:.14em; text-transform:uppercase; }
+.sidebar .eyebrow { color:#8fcbb9; }
+.secondary-button { margin-top:auto; padding:12px; color:white; border:1px solid rgba(255,255,255,.2); border-radius:12px; background:transparent; cursor:pointer; }
+.account-card { display:grid; gap:5px; padding:13px; border-radius:13px; background:rgba(255,255,255,.07); }.account-card small{color:#b9cec8;overflow:hidden;text-overflow:ellipsis}.account-card button{margin-top:5px;padding:7px;border:0;border-radius:8px;color:#123d35;background:#bcebdc;cursor:pointer}.dashboard-link{color:#bcebdc;text-decoration:none;font-size:13px}
+.chat-panel { min-width:0; display:grid; grid-template-rows:auto 1fr auto auto; }
+header { padding:28px 34px 22px; display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid var(--line); }
+h1 { margin:5px 0 0; font:700 28px/1.15 Georgia,serif; } header a { color:var(--accent-dark); text-decoration:none; font-weight:700; }
+.messages { overflow-y:auto; padding:30px 34px; background:linear-gradient(#fbfcfc,#f5f8f7); }
+.message { display:flex; gap:11px; margin:0 0 20px; animation:rise .2s ease-out; }.message.user { justify-content:flex-end; }.message.user .avatar { order:2; background:#dce7e4; color:#31544c; }
+.avatar { flex:0 0 34px; height:34px; display:grid; place-items:center; border-radius:11px; color:white; background:var(--accent); font-size:11px; font-weight:900; }
+.bubble { max-width:min(680px,80%); padding:14px 16px; border:1px solid var(--line); border-radius:5px 17px 17px; background:white; box-shadow:0 4px 18px rgba(38,65,59,.055); }
+.user .bubble { color:white; border-color:var(--accent); border-radius:17px 5px 17px 17px; background:var(--accent); }.bubble p { margin:0; white-space:pre-wrap; line-height:1.55; }.bubble small { display:block; margin-top:8px; color:#7b898e; }.user .bubble small { color:#c9eee5; }
+.source-list { display:flex; flex-wrap:wrap; gap:6px; margin-top:10px; }.source-list span { padding:4px 7px; border-radius:6px; color:#46625b; background:#edf3f1; font-size:11px; }
+.suggestions { display:flex; flex-wrap:wrap; gap:8px; margin-left:45px; }.suggestions button { padding:9px 11px; color:#34574e; border:1px solid #cee0da; border-radius:999px; background:#fff; cursor:pointer; }
+.composer { margin:16px 34px 8px; padding:8px 8px 8px 16px; display:flex; gap:10px; align-items:flex-end; border:1px solid #cbd7d4; border-radius:16px; background:#fff; box-shadow:0 7px 25px rgba(31,67,58,.08); }
+textarea { flex:1; max-height:130px; padding:8px 0; resize:none; border:0; outline:0; color:var(--ink); background:transparent; }.composer button { width:42px; height:42px; border:0; border-radius:12px; color:white; background:var(--accent); cursor:pointer; }.composer button:disabled { opacity:.5; }
+.disclaimer { margin:0 34px 14px; color:var(--muted); text-align:center; font-size:11px; }.sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0,0,0,0); }
+dialog{width:min(430px,calc(100% - 32px));padding:0;border:0;border-radius:20px;box-shadow:0 24px 80px #102a2466}dialog::backdrop{background:#102a24aa;backdrop-filter:blur(4px)}#auth-form{position:relative;display:grid;gap:15px;padding:30px}#auth-form h2{margin:0;font:700 28px Georgia,serif}#auth-form label{display:grid;gap:6px;color:#3f514d;font-size:13px;font-weight:700}#auth-form input{padding:11px;border:1px solid #cbd7d4;border-radius:10px;outline-color:var(--accent)}.dialog-close{position:absolute;right:16px;top:14px;border:0;background:transparent;font-size:25px;cursor:pointer}.primary-button{padding:12px;border:0;border-radius:11px;color:#fff;background:var(--accent);font-weight:800;cursor:pointer}.text-button{border:0;color:var(--accent-dark);background:transparent;cursor:pointer}.form-error{min-height:18px;margin:0;color:#b42318;font-size:13px}.rating{display:flex;gap:4px;margin-top:10px}.rating button{border:0;background:transparent;cursor:pointer;font-size:18px}
+@keyframes rise { from { opacity:0; transform:translateY(5px); } }
+@media (max-width:760px) { .app-shell { width:100%; height:100vh; min-height:0; margin:0; grid-template-columns:1fr; border:0; border-radius:0; }.sidebar { display:none; } header,.messages { padding-left:20px; padding-right:20px; }.composer { margin-left:20px; margin-right:20px; }.bubble { max-width:86%; } }

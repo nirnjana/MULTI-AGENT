@@ -1,0 +1,17 @@
+services:
+  support:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - support-data:/app/data
+      - model-cache:/root/.cache
+      - ./knowledge_base:/app/knowledge_base
+    restart: unless-stopped
+
+volumes:
+  support-data:
+  model-cache:
+

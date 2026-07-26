@@ -1,0 +1,12 @@
+[
+  {"query":"I was charged twice for one order","agent":"billing","source":"billing-faq.md"},
+  {"query":"When will my approved refund reach my bank?","agent":"billing","source":"refund-policy.md"},
+  {"query":"Premium is locked even though payment succeeded","agent":"billing","source":"billing-faq.md"},
+  {"query":"The app crashes whenever I open it","agent":"technical","source":"technical-support.md"},
+  {"query":"I cannot login and the reset link expired","agent":"technical","source":"technical-support.md"},
+  {"query":"What benefits are included with Premium?","agent":"product","source":"product-guide.md"},
+  {"query":"Can every product get same-day delivery?","agent":"product","source":"product-guide.md"},
+  {"query":"How long does standard shipping take?","agent":"faq","source":"shipping-policy.md"},
+  {"query":"I am unhappy and want a human manager","agent":"complaint","source":null},
+  {"query":"Can I change my delivery address after dispatch?","agent":"faq","source":"shipping-policy.md"}
+]

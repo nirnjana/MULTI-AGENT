@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NovaCart AI Support</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark">N</span><div><strong>NovaCart</strong><small>AI Support Desk</small></div></div>
+      <section class="status-card">
+        <span id="status-dot" class="status-dot"></span>
+        <div><strong id="status-label">Connecting…</strong><small id="status-detail">Checking support services</small></div>
+      </section>
+      <section class="agent-list">
+        <p class="eyebrow">Specialist agents</p>
+        <div>💳 Billing</div><div>🛠️ Technical</div><div>📦 Product</div><div>🤝 Complaints</div><div>💬 FAQ</div>
+      </section>
+      <section id="account-card" class="account-card">
+        <strong id="account-name">Guest user</strong>
+        <small id="account-email">Sign in to save conversations</small>
+        <button id="account-action">Sign in / Register</button>
+      </section>
+      <a class="dashboard-link" href="/dashboard">Analytics dashboard →</a>
+      <button id="new-chat" class="secondary-button">＋ New conversation</button>
+    </aside>
+
+    <section class="chat-panel">
+      <header><div><p class="eyebrow">Customer support</p><h1>How can we help?</h1></div><a href="/docs" target="_blank">API docs ↗</a></header>
+      <div id="messages" class="messages" aria-live="polite">
+        <article class="message assistant">
+          <div class="avatar">AI</div>
+          <div class="bubble"><p>Hi! I can help with billing, technical issues, products, shipping, and company policies.</p><small>Ask a question to begin</small></div>
+        </article>
+        <div class="suggestions">
+          <button>When will my refund arrive?</button>
+          <button>I paid but Premium is locked</button>
+          <button>How long does delivery take?</button>
+        </div>
+      </div>
+      <form id="chat-form" class="composer">
+        <label for="message" class="sr-only">Your message</label>
+        <textarea id="message" maxlength="4000" rows="1" placeholder="Describe your issue…" required></textarea>
+        <button id="voice" type="button" aria-label="Speak message" title="Voice input">🎙</button>
+        <button id="send" type="submit" aria-label="Send message">➤</button>
+      </form>
+      <p class="disclaimer">AI responses may be imperfect. Never share passwords, OTPs, or complete card details.</p>
+    </section>
+  </main>
+  <dialog id="auth-dialog">
+    <form id="auth-form" method="dialog">
+      <button type="button" class="dialog-close" aria-label="Close">×</button>
+      <p class="eyebrow">Secure account</p><h2 id="auth-title">Sign in</h2>
+      <label id="name-field">Name<input id="auth-name" autocomplete="name"></label>
+      <label>Email<input id="auth-email" type="email" autocomplete="email" required></label>
+      <label>Password<input id="auth-password" type="password" minlength="8" autocomplete="current-password" required></label>
+      <p id="auth-error" class="form-error"></p>
+      <button class="primary-button" type="submit">Continue</button>
+      <button id="auth-mode" type="button" class="text-button">Need an account? Register</button>
+    </form>
+  </dialog>
+  <script src="/static/app.js"></script>
+</body>
+</html>
